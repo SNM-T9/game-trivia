@@ -1,0 +1,8 @@
+{
+  "name": "buzz-floor",
+  "version": "1.0.0",
+  "description": "Local multiplayer buzzer trivia with room codes, teams, and image rounds",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
